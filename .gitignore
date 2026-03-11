@@ -22,3 +22,6 @@ survey-app
 
 # OS
 .DS_Store
+survey.db
+*.exe
+survey-app

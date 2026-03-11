@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Survey App</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding-top: 50px; }
+        form { background: #f4f4f4; padding: 20px; display: inline-block; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <h1>How is your Go journey going?</h1>
+    <form action="/submit" method="POST">
+        <input type="text" name="answer" placeholder="It's awesome!" required>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
